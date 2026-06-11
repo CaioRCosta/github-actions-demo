@@ -1,6 +1,3 @@
-"""
-Testes unitários para o módulo calculator.py
-"""
 import unittest
 from calculator import (
     add, subtract, multiply, divide,

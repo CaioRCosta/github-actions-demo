@@ -9,8 +9,7 @@ on:
 jobs:
   test:
     name: Testes (${{ matrix.os }} / Python ${{ matrix.python-version }})
-
-    # ─── Matrix: 3 sistemas operacionais × 2 versões Python ───────────────────
+ 
     strategy:
       fail-fast: false
       matrix:
@@ -30,7 +29,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
 
-      # 3. Exibir versão (útil para log)
+      # 3. Exibir versão
       - name: Exibir versão do Python
         run: python --version
 
